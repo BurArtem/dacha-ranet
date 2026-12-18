@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://burartem.github.io/dacha-ranet/sitemap.xml
