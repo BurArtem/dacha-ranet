@@ -125,6 +125,12 @@ section{padding:72px 0;scroll-margin-top:60px}
 .bar-ic{padding:8px 10px}
 @media (max-width:860px){.cta-btns{width:100%}.cta-btns .btn{flex:1 1 auto}}
 
+/* drive */
+.drive{margin-top:34px}
+.drive h3{color:var(--green);font-size:20px}
+.drive video{width:100%;aspect-ratio:16/9;border-radius:var(--radius);background:#000;box-shadow:var(--shadow)}
+.drive p{color:var(--muted);margin:10px 0 0}
+
 /* rooms */
 .room-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
 .room-grid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/5}
@@ -319,8 +325,8 @@ footer{background:#121a16;color:#8fa198;font-size:13.5px;padding:26px 0 90px;tex
   <div class="wrap video-grid">
     <div class="reveal">
       <span class="eyebrow">Відео-огляд</span>
-      <h2>Подивіться дачу, не виходячи з дому</h2>
-      <p class="lead">Хвилина відео: дорога від Дніпра, будинок, кімнати, мансарда, камін і лазня. Знімали цієї зими, в сонячний день.</p>
+      <h2>Огляд дачі — усе за кілька хвилин</h2>
+      <p class="lead">Повний огляд у прискореному режимі: двір і сад, гараж, усі чотири кімнати, кухня, мансарда, балкон, лазня — і камін зі звуком живого вогню. Подивіться заздалегідь, щоб приїхати вже знаючи, що вас чекає.</p>
       <ul class="checks">
         <li>Асфальтована дорога до самої дачі — їхати зручно в будь-яку погоду</li>
         <li>Цегляний будинок на фундаменті, з погребом і балконом</li>
@@ -482,6 +488,11 @@ footer{background:#121a16;color:#8fa198;font-size:13.5px;padding:26px 0 90px;tex
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span><div><b>Слобожанське поруч</b> — магазини, аптеки, транспорт</div></li>
         <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M10 20c0-3 3-5 6-5s6 2 6 5"/></svg></span><div><b>Хороші сусіди</b> — спокійне садове товариство</div></li>
       </ul>
+    </div>
+    <div class="drive reveal">
+      <h3>Дорога до дачі — повністю, від повороту біля «Метро» до воріт</h3>
+      <video src="video/drive.mp4" poster="video/drive_poster.jpg" controls playsinline preload="none"></video>
+      <p>Знято восени. Відео трохи прискорене, але всі повороти добре видно — легко доїхати самостійно.</p>
     </div>
     <div class="cta-row reveal"><p>Підкажемо дорогу і зустрінемо на місці — дзвоніть.</p><div class="cta-btns"><a class="btn btn-gold" href="tel:+380504587363"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>050 458 73 63</a><a class="btn btn-viber" href="viber://chat?number=%2B380504587363" aria-label="Написати у Viber"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.9 2 3 5.3 3 10.2c0 2.8 1.3 5 3.5 6.4V21l3.6-2.4c.6.1 1.2.2 1.9.2 5.1 0 9-3.3 9-8.6S17.1 2 12 2zm4.6 12.2c-.3.6-1.3 1.2-1.8 1.2-1.6.1-4.7-1.6-6.5-4.6-.8-1.3-1.1-2.6-.2-3.6.4-.4 1-.6 1.3-.4.3.1.9 1.6 1 1.8.1.3 0 .6-.3.9l-.4.4c.3.9 1.6 2.4 2.9 2.9l.5-.5c.3-.3.6-.3.9-.2.3.2 1.6.8 1.8 1 .1.2 0 .6-.2 1.1z"/></svg>Viber</a><a class="btn btn-tg" href="https://t.me/BurianskyiAndrii" target="_blank" rel="noopener" aria-label="Написати в Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6l-3.1 14.6c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.9 13.1 2.2 11.6c-1-.3-1-1 .2-1.5l18.2-7c.9-.3 1.6.2 1.3 1.5z"/></svg>Telegram</a></div></div>
   </div>
