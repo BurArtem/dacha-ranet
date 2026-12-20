@@ -38,6 +38,8 @@ h2{font-size:clamp(28px,4vw,42px);color:var(--green)}
 h3{margin:0 0 .3em;font-size:19px}
 .lead{font-size:18px;color:var(--muted);max-width:720px}
 section{padding:72px 0;scroll-margin-top:60px}
+.owner-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold-2);color:#2a2410;font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(17px,2.4vw,24px);letter-spacing:.06em;text-transform:uppercase;padding:8px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35);margin-bottom:16px}
+.owner-badge::before{content:"\2713";font-size:1.05em}
 .eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
 
 /* top bar */
@@ -288,7 +290,7 @@ footer{background:#121a16;color:#8fa198;font-size:13.5px;padding:26px 0 90px;tex
 <section class="hero">
   <img class="bg" src="img/full/00503.jpg" alt="Цегляна дача з мансардою в СТ «Ранет», Слобожанське" fetchpriority="high" width="2200" height="1236">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--gold-2)">Від власника · без переплат</span>
+    <span class="owner-badge">Від власника · без переплат</span>
     <h1>Цегляна дача з лазнею і мансардою — 6 хвилин від «Метро»</h1>
     <p class="loc">СТ «Ранет», смт Слобожанське · будинок 42,5 м² · ділянка 5,1 сотки · асфальт до самих воріт</p>
     <div class="price-card">
@@ -535,7 +537,7 @@ footer{background:#121a16;color:#8fa198;font-size:13.5px;padding:26px 0 90px;tex
 <section class="final" id="contact">
   <div class="bg"></div>
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--gold-2)">Від власника</span>
+    <span class="owner-badge">Від власника</span>
     <h2>Приїжджайте подивитися</h2>
     <div class="price">24 900 $</div>
     <p style="opacity:.9;margin:0">торг біля дачі · без переплат · меблі та техніка залишаються</p>
